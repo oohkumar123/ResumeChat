@@ -48,3 +48,11 @@ describe('profile data', () => {
     expect(data).not.toMatch(/\b\d+ [A-Z][a-z]+ (Street|Avenue|Road|Drive|Lane|Court)\b/);
   });
 });
+
+describe('questions as visitors phrase them', () => {
+  it('answers them', () => {
+    expect(answer('where did he study')).toContain('UC Berkeley');
+    expect(answer('has he worked with Vue.js')).toContain('Williams Sonoma');
+    expect(answer('What is his strongest skill')).toContain('HTML (98%)');
+  });
+});

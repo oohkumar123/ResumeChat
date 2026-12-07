@@ -5,10 +5,10 @@ import { answer } from '@/lib/answer';
 
 const SUGGESTIONS = [
   'What did Kumar do at C3.ai?',
-  'What are their strongest skills?',
-  'Have they worked with Vue.js?',
+  'What are his strongest skills?',
+  'Has he worked with Vue.js?',
   'Which projects have live demos?',
-  'Where did they study?',
+  'Where did he study?',
 ];
 
 export default function Chat() {
