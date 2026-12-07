@@ -1,4 +1,4 @@
-:HL["/resume-chat/_next/static/chunks/2ovwlzcn7mbhz.css","style"]
+:HL["/ResumeChat/_next/static/chunks/2ovwlzcn7mbhz.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"s6kulUVx5fneGH7QB3dy_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"g7USLDRFdDo6HQbFcBaEz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
