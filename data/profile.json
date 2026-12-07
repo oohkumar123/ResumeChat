@@ -259,7 +259,13 @@
       "name": "Trading Practice Demo",
       "tech": "Next.js",
       "description": "A day-trading practice app with a scanner, simulated bracket orders and bar-by-bar chart replay, running on invented data.",
-      "demo": "https://oohkumar123.github.io/trading-demo/"
+      "demo": "https://oohkumar123.github.io/TradingDemo/"
+    },
+    {
+      "name": "Resume Chat",
+      "tech": "Next.js",
+      "description": "A chat page that answers questions about my experience, matched from my résumé right in the browser.",
+      "demo": "https://oohkumar123.github.io/ResumeChat/"
     }
   ]
 }
